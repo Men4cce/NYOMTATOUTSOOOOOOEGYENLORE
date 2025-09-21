@@ -1,0 +1,6 @@
+Vonalkód,Gyáriszám,Gépkód,Nyomtató típusa,Toner,Épület,Leltárkörzet,IP cím,Szobaszám,raktaron
+LK235345,QHJ53435,34534,HP LaserJet P2015,HP 53X (CE253),Markó 27.,341AF53A,192.168.1.10,fsz.53 dolgozószoba,1
+LK998877,QHJ99911,88221,HP LaserJet Pro M402dn,HP 26X (CF226X),Markó 27.,341A112,192.168.1.21,I. em. 12 tárgyaló,1
+LK123456,QHJ12345,77777,Brother HL-L2352DW,TN-2421,Markó 27.,341AF12D,192.168.1.40,fsz.12 iroda,1
+LK555111,SN223456,66001,Canon MF645Cx,Canon 054H Black,Markó 27.,341AF22A,192.168.1.22,II. em. 204 iroda,0
+LK777888,MNX87432,99883,Kyocera ECOSYS M5526cdw,TK-5240K,Markó 27.,341AF55B,192.168.1.12,fsz. 5 recepció,1
